@@ -172,8 +172,7 @@ Hindsight Cloud is the primary memory backend, with SQLite TF-IDF fallback funct
 ### Step 1: Clone the repository
 
 ```powershell
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd IncidentIQ
+git clone https://github.com/Joshnika-Pittala/IncidentIQ.git
 ```
 
 ### Step 2: Create a virtual environment
